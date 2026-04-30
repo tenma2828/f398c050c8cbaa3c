@@ -1,0 +1,5 @@
+Video URL:
+https://tenma2828.github.io/player/?list=https://raw.githubusercontent.com/tenma2828/f398c050c8cbaa3c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tenma2828.github.io/player/?list=https://raw.githubusercontent.com/tenma2828/f398c050c8cbaa3c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
